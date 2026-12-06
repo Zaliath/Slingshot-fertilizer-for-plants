@@ -30,4 +30,7 @@ Put reference images in `References/`.
 - **Animations / sounds**:
   - Zone banner pop tween: `UIScale` `1.15 -> 1.0` over `0.22s` (`Enum.EasingStyle.Back`, `Out`) + `Pop` sound (`0.35` scale).
   - UI SFX (`ReplicatedStorage.Config.SoundsConfig`): `ButtonHover` (`10066936758`), `ButtonClick` (`113397864512278`), `PurchaseSuccess` (`17403146731`), `PurchaseFail` (`9119144736`), `Pop` (`113397864512278`), `Slide` (`9126233950`).
-- **StarterGui ScreenGuis (12)**: `StatsGui`, `HUDGui`, `LaunchGui`, `CutsceneGui`, `BackpackGui`, `FoodShop` (Fertilizer Shop), `SlingshotShop`, `TraitRerollGui`, `SellGui`, `IndexGui`, `ExclusiveShop`, `GameSettings`.
+- **HUD & Navigation Layout**:
+  - **Left Sidebar (`HUDGui.LeftSidebar`)**: Contains only **Shop** (`ShopButtonHolder`, `LayoutOrder = 1`) and **Index** (`IndexButtonHolder`, `LayoutOrder = 2`). Slingshots, Fertilizers, My Plot TP, and the bottom-center `"SLINGSHOT!"` TP button are removed so players walk to world pads / `StarterArea`.
+  - **Topbar (`TopbarPlus` v3.5.0)**: Left-aligned **Settings** gear icon (`UIAssetsConfig.Settings`, `rbxassetid://112044233145307`) toggles `GameSettings` and hides in non-`Normal` UI modes.
+- **StarterGui ScreenGuis (13)**: `StatsGui`, `HUDGui`, `LaunchGui`, `CutsceneGui`, `OfflineEarningsGui`, `BackpackGui`, `FoodShop` (Fertilizer Shop), `SlingshotShop`, `TraitRerollGui`, `SellGui`, `IndexGui`, `ExclusiveShop`, `GameSettings`.

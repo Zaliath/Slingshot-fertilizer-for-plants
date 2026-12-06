@@ -29,9 +29,9 @@
   - **Tier Multipliers**: Tier 1 = `1.0x`, Tier 2 = `2.6x`, Tier 3 = `7.5x`.
   - **Base Cash/s**: `max(5, floor(baseIncome * tierMult + 0.5))`.
   - **Base Sell Value**: `max(25, BaseCashPerSec * 14)`.
-  - **Placed Income/s**: `max(1, floor(BaseCashPerSec * MutationMult * SizeMult * (DoubleCashPass ? 2 : 1) * ServerCashBoost + 0.5))` (note: `traitMult = 1` in `DataService`).
+  - **Placed Income/s**: `max(1, floor(BaseCashPerSec * MutationMult * SizeMult * (DoubleCashPass ? 2 : 1) * ServerCashBoost + 0.5))` (paid automatically every `1s` directly to `Cash` via `DataService.AddPassiveCash`; note `traitMult = 1` in `DataService`).
   - **Actual Sell Value**: `max(10, floor(BaseSellValue * MutationMult * SizeMult + 0.5))`.
-  - **Offline Earnings**: `50%` of placed base × mutation × size rate (`GameConfig.OfflineEarningsRate = 0.5`), capped at `12 hours` (`MaxOfflineSeconds = 43200`), minimum `>10s` offline. Can be doubled via `OfflineDouble` DevProduct.
+  - **Offline Earnings**: `50%` of placed base × mutation × size rate (`GameConfig.OfflineEarningsRate = 0.5`, optionally doubled by `DoubleCash` when `GameConfig.OfflineDoubleCashApplies = true`, currently `false`), capped at `12 hours` (`MaxOfflineSeconds = 43200`), minimum `>10s` offline. Held in `PendingOfflineCash` until the player clicks **Claim** (`1x` via `Offline_Claim`) or **2X Claim** (`2x` via `OfflineDouble` DevProduct `3739612495`) in `OfflineEarningsGui`.
 
 - **Seed Packs (`SeedPacksConfig`)**:
   - **Enchanted Seed** (`EnchantedSeed`): `Plant_13_2` Neon (35), `Plant_13_3` Diamond (25), `Plant_15_3` Gold (20), `Plant_17_2` Crystal (12), `Plant_18_3` Rainbow (6), `Plant_19_3` Void (2).
