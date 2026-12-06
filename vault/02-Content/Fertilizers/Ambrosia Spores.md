@@ -2,14 +2,14 @@
 
 Tags: #Fertilizers
 
-- **Id**: 13
+- **Id**: 21
 - **Name**: Ambrosia Spores
-- **Price**: $1,900,000,000 ($1.9B)
+- **Price**: $13QaDc
 - **Effect**: Increases plant tier luck and mutation roll chance
-- **Luck Multiplier**: 15.0x
-- **Mutation Bonus**: +32%
+- **Luck Multiplier**: 43x
+- **Mutation Bonus**: +40%
 - **Rarity**: Legendary
-- **How obtained**: Fertilizer Shop (`FoodShop` UI) for $1.9B
+- **How obtained**: Purchased from Fertilizer Shop for $13QaDc
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.Fertilizers.Fertilizer_13` · `ReplicatedStorage.Config.FertilizersConfig`
+- **Studio path**: `ReplicatedStorage.Fertilizers.Fertilizer_21` · `ReplicatedStorage.Config.FertilizersConfig`
 - **Notes**: Equipped via the Fertilizer Shop (`FertilizerShopClient`).

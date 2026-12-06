@@ -2,15 +2,15 @@
 
 Tags: #Slingshots
 
-- **Id**: 19
+- **Id**: 39
 - **Name**: Eclipse Nova
-- **Price**: $50,000,000,000,000 ($50T)
-- **Power / Reach**: 11,410 studs
-- **Range / Target Zone**: [[Eclipse Kingdom]]
+- **Price**: $34UVg
+- **Power / Reach**: 11,380 studs
+- **Range / Target Zone**: [[Eclipse Kingdom]] (Step 3)
 - **Cooldown**: 1.4s (`GameConfig.LaunchCooldown`)
 - **Rarity**: Exotic
-- **Special effect**: Reaches the Eclipse Kingdom edge.
-- **How obtained**: Slingshot Shop (`SlingshotShop` UI) for $50T
+- **Special effect**: Maxes out reach to Eclipse Kingdom's edge.
+- **How obtained**: Purchased from Slingshot Shop for $34UVg
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.Slingshots.Slingshot_19` · `ReplicatedStorage.Config.SlingshotsConfig`
-- **Notes**: Actual launch distance scales with power bar timing (`0.50x`–`1.50x`, capped at `1.35x` reach; `1.25x` extra on Super Launch) and player [[Traits/_Index|Active Trait]] `RangeBonus`.
+- **Studio path**: `ReplicatedStorage.Slingshots.Slingshot_39` · `ReplicatedStorage.Config.SlingshotsConfig`
+- **Notes**: Distance scales cleanly (`WEAK` `0.70x`, `OKAY` `0.84x`, `GOOD` `0.96x`, `GREAT` `1.02x`, `PERFECT` `1.07x`, `SUPER` `1.18x`) plus player [[Traits/_Index|Active Trait]] `RangeBonus`.

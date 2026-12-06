@@ -6,7 +6,7 @@ Tags: #Fertilizers
 - **Name**: Garden Compost
 - **Price**: Free (Starter)
 - **Effect**: Increases plant tier luck and mutation roll chance
-- **Luck Multiplier**: 1.0x
+- **Luck Multiplier**: 1x
 - **Mutation Bonus**: +0%
 - **Rarity**: Common
 - **How obtained**: Starter fertilizer (owned by default); also listed in Fertilizer Shop

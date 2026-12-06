@@ -2,15 +2,15 @@
 
 Tags: #Slingshots
 
-- **Id**: 12
+- **Id**: 19
 - **Name**: Relic Arbalest
-- **Price**: $480,000,000 ($480M)
-- **Power / Reach**: 2,790 studs
-- **Range / Target Zone**: [[Ancient Ruins]]
+- **Price**: $6TDc
+- **Power / Reach**: 2,795 studs
+- **Range / Target Zone**: [[Ancient Ruins]] (Step 2)
 - **Cooldown**: 1.4s (`GameConfig.LaunchCooldown`)
 - **Rarity**: Legendary
-- **Special effect**: Reaches Ancient Ruins.
-- **How obtained**: Slingshot Shop (`SlingshotShop` UI) for $480M
+- **Special effect**: Vaults past Ancient Ruins obelisks.
+- **How obtained**: Purchased from Slingshot Shop for $6TDc
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.Slingshots.Slingshot_12` · `ReplicatedStorage.Config.SlingshotsConfig`
-- **Notes**: Actual launch distance scales with power bar timing (`0.50x`–`1.50x`, capped at `1.35x` reach; `1.25x` extra on Super Launch) and player [[Traits/_Index|Active Trait]] `RangeBonus`.
+- **Studio path**: `ReplicatedStorage.Slingshots.Slingshot_19` · `ReplicatedStorage.Config.SlingshotsConfig`
+- **Notes**: Distance scales cleanly (`WEAK` `0.70x`, `OKAY` `0.84x`, `GOOD` `0.96x`, `GREAT` `1.02x`, `PERFECT` `1.07x`, `SUPER` `1.18x`) plus player [[Traits/_Index|Active Trait]] `RangeBonus`.

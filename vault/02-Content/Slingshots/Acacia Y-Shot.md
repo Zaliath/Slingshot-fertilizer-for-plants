@@ -4,13 +4,13 @@ Tags: #Slingshots
 
 - **Id**: 2
 - **Name**: Acacia Y-Shot
-- **Price**: $650 ($650)
-- **Power / Reach**: 365 studs
-- **Range / Target Zone**: [[Savanna]]
+- **Price**: $12K
+- **Power / Reach**: 225 studs
+- **Range / Target Zone**: [[Savanna]] (Step 1)
 - **Cooldown**: 1.4s (`GameConfig.LaunchCooldown`)
 - **Rarity**: Common
-- **Special effect**: Reaches the Savanna biome.
-- **How obtained**: Slingshot Shop (`SlingshotShop` UI) for $650
+- **Special effect**: Guarantees reaching the Savanna biome.
+- **How obtained**: Purchased from Slingshot Shop for $12K
 - **Status**: built
 - **Studio path**: `ReplicatedStorage.Slingshots.Slingshot_2` · `ReplicatedStorage.Config.SlingshotsConfig`
-- **Notes**: Actual launch distance scales with power bar timing (`0.50x`–`1.50x`, capped at `1.35x` reach; `1.25x` extra on Super Launch) and player [[Traits/_Index|Active Trait]] `RangeBonus`.
+- **Notes**: Distance scales cleanly (`WEAK` `0.70x`, `OKAY` `0.84x`, `GOOD` `0.96x`, `GREAT` `1.02x`, `PERFECT` `1.07x`, `SUPER` `1.18x`) plus player [[Traits/_Index|Active Trait]] `RangeBonus`.

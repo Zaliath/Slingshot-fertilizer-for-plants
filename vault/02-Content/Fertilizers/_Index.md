@@ -2,26 +2,46 @@
 
 Tags: #Fertilizers
 
-19 fertilizers defined in `ReplicatedStorage.Config.FertilizersConfig`.
+39 fertilizers defined in `ReplicatedStorage.Config.FertilizersConfig`.
 
 | Id | Name | Rarity | Cost | Luck Mult | Mutation Bonus |
 |---|---|---|---|---|---|
-| 1 | [[Garden Compost]] | Common | Free | 1.0x | +0% |
-| 2 | [[Savanna Loam]] | Common | $450 | 1.25x | +2% |
-| 3 | [[Cactus Mulch]] | Uncommon | $1.8K | 1.55x | +4% |
-| 4 | [[Rainforest Guano]] | Uncommon | $6.8K | 1.95x | +6% |
-| 5 | [[Kelp Tonic]] | Rare | $24K | 2.45x | +8% |
-| 6 | [[Alpine Mineral]] | Rare | $90K | 3.1x | +11% |
-| 7 | [[Amber Peat]] | Rare | $340K | 3.9x | +14% |
-| 8 | [[Glacial Nitre]] | Epic | $1.35M | 4.9x | +17% |
-| 9 | [[Dino Fossil Dust]] | Epic | $5.4M | 6.2x | +20% |
-| 10 | [[Abyssal Brine]] | Epic | $22M | 7.8x | +23% |
-| 11 | [[Infernal Ash]] | Legendary | $92M | 9.8x | +26% |
-| 12 | [[Runic Soil]] | Legendary | $410M | 12.2x | +29% |
-| 13 | [[Ambrosia Spores]] | Legendary | $1.9B | 15.0x | +32% |
-| 14 | [[Shadow Silt]] | Mythic | $9.2B | 18.5x | +35% |
-| 15 | [[Golden Manure]] | Mythic | $46B | 22.5x | +38% |
-| 16 | [[Ectoplasm Feed]] | Mythic | $240B | 27.0x | +41% |
-| 17 | [[Isotope Pellets]] | Secret | $1.3T | 32.5x | +44% |
-| 18 | [[Chaos Confetti]] | Exotic | $7.2T | 39.0x | +47% |
-| 19 | [[Eclipse Stardust]] | Exotic | $42T | 48.0x | +52% |
+| 1 | [[Garden Compost]] | Common | Free | 1x | +0% |
+| 2 | [[Savanna Loam]] | Common | $9K | 1.3x | +2% |
+| 3 | [[Cactus Mulch]] | Uncommon | $300M | 1.65x | +4% |
+| 4 | [[Rainforest Guano]] | Uncommon | $850B | 2.1x | +6% |
+| 5 | [[Kelp Tonic]] | Rare | $2.5Qa | 2.65x | +8% |
+| 6 | [[Gravel Dust]] | Rare | $17Qi | 3.3x | +10% |
+| 7 | [[Alpine Mineral]] | Rare | $9.5Sx | 4.1x | +12% |
+| 8 | [[Pine Humus]] | Rare | $48Sx | 5x | +14% |
+| 9 | [[Amber Peat]] | Rare | $27Sp | 6.1x | +16% |
+| 10 | [[Frost Powder]] | Epic | $130Sp | 7.4x | +18% |
+| 11 | [[Glacial Nitre]] | Epic | $75Oc | 8.9x | +20% |
+| 12 | [[Volcanic Silt]] | Epic | $380Oc | 10.6x | +22% |
+| 13 | [[Dino Fossil Dust]] | Epic | $210No | 12.6x | +24% |
+| 14 | [[Seafloor Kelp]] | Epic | $1.1Dc | 14.8x | +26% |
+| 15 | [[Abyssal Brine]] | Epic | $600Dc | 17.5x | +28% |
+| 16 | [[Cinder Dust]] | Legendary | $3UDc | 20.5x | +30% |
+| 17 | [[Infernal Ash]] | Legendary | $1.6DDc | 24x | +32% |
+| 18 | [[Temple Sand]] | Legendary | $8.5DDc | 28x | +34% |
+| 19 | [[Runic Soil]] | Legendary | $4.7TDc | 32.5x | +36% |
+| 20 | [[Pixie Pollen]] | Legendary | $24TDc | 37.5x | +38% |
+| 21 | [[Ambrosia Spores]] | Legendary | $13QaDc | 43x | +40% |
+| 22 | [[Dusk Mulch]] | Mythic | $150QaDc | 49x | +42% |
+| 23 | [[Wraith Compost]] | Mythic | $20QiDc | 56x | +44% |
+| 24 | [[Shadow Silt]] | Mythic | $150QiDc | 63x | +46% |
+| 25 | [[Wheat Husk]] | Mythic | $450QiDc | 71x | +47% |
+| 26 | [[Pumpkin Mash]] | Mythic | $57SxDc | 80x | +49% |
+| 27 | [[Golden Manure]] | Mythic | $430SxDc | 90x | +50% |
+| 28 | [[Fog Brine]] | Mythic | $1.2SpDc | 100x | +52% |
+| 29 | [[Spectral Kelp]] | Mythic | $160SpDc | 112x | +53% |
+| 30 | [[Ectoplasm Feed]] | Mythic | $1.2OcDc | 124x | +55% |
+| 31 | [[Radium Grit]] | Secret | $3.5OcDc | 138x | +56% |
+| 32 | [[Reactor Slurry]] | Secret | $450OcDc | 152x | +58% |
+| 33 | [[Isotope Pellets]] | Secret | $3.4NoDc | 168x | +59% |
+| 34 | [[Popcorn Ash]] | Exotic | $10NoDc | 184x | +61% |
+| 35 | [[Sugar Dust]] | Exotic | $1.2Vg | 200x | +62% |
+| 36 | [[Chaos Confetti]] | Exotic | $9.5Vg | 215x | +63% |
+| 37 | [[Lunar Regolith]] | Exotic | $28Vg | 225x | +64% |
+| 38 | [[Corona Ash]] | Exotic | $3.5UVg | 233x | +65% |
+| 39 | [[Eclipse Stardust]] | Exotic | $27UVg | 240x | +66% |

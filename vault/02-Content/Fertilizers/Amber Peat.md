@@ -2,14 +2,14 @@
 
 Tags: #Fertilizers
 
-- **Id**: 7
+- **Id**: 9
 - **Name**: Amber Peat
-- **Price**: $340,000 ($340K)
+- **Price**: $27Sp
 - **Effect**: Increases plant tier luck and mutation roll chance
-- **Luck Multiplier**: 3.9x
-- **Mutation Bonus**: +14%
+- **Luck Multiplier**: 6.1x
+- **Mutation Bonus**: +16%
 - **Rarity**: Rare
-- **How obtained**: Fertilizer Shop (`FoodShop` UI) for $340K
+- **How obtained**: Purchased from Fertilizer Shop for $27Sp
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.Fertilizers.Fertilizer_7` · `ReplicatedStorage.Config.FertilizersConfig`
+- **Studio path**: `ReplicatedStorage.Fertilizers.Fertilizer_9` · `ReplicatedStorage.Config.FertilizersConfig`
 - **Notes**: Equipped via the Fertilizer Shop (`FertilizerShopClient`).

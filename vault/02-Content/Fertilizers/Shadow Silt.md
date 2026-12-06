@@ -2,14 +2,14 @@
 
 Tags: #Fertilizers
 
-- **Id**: 14
+- **Id**: 24
 - **Name**: Shadow Silt
-- **Price**: $9,200,000,000 ($9.2B)
+- **Price**: $150QiDc
 - **Effect**: Increases plant tier luck and mutation roll chance
-- **Luck Multiplier**: 18.5x
-- **Mutation Bonus**: +35%
+- **Luck Multiplier**: 63x
+- **Mutation Bonus**: +46%
 - **Rarity**: Mythic
-- **How obtained**: Fertilizer Shop (`FoodShop` UI) for $9.2B
+- **How obtained**: Purchased from Fertilizer Shop for $150QiDc
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.Fertilizers.Fertilizer_14` · `ReplicatedStorage.Config.FertilizersConfig`
+- **Studio path**: `ReplicatedStorage.Fertilizers.Fertilizer_24` · `ReplicatedStorage.Config.FertilizersConfig`
 - **Notes**: Equipped via the Fertilizer Shop (`FertilizerShopClient`).

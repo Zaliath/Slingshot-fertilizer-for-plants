@@ -2,14 +2,14 @@
 
 Tags: #Fertilizers
 
-- **Id**: 9
+- **Id**: 13
 - **Name**: Dino Fossil Dust
-- **Price**: $5,400,000 ($5.4M)
+- **Price**: $210No
 - **Effect**: Increases plant tier luck and mutation roll chance
-- **Luck Multiplier**: 6.2x
-- **Mutation Bonus**: +20%
+- **Luck Multiplier**: 12.6x
+- **Mutation Bonus**: +24%
 - **Rarity**: Epic
-- **How obtained**: Fertilizer Shop (`FoodShop` UI) for $5.4M
+- **How obtained**: Purchased from Fertilizer Shop for $210No
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.Fertilizers.Fertilizer_9` · `ReplicatedStorage.Config.FertilizersConfig`
+- **Studio path**: `ReplicatedStorage.Fertilizers.Fertilizer_13` · `ReplicatedStorage.Config.FertilizersConfig`
 - **Notes**: Equipped via the Fertilizer Shop (`FertilizerShopClient`).

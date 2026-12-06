@@ -2,14 +2,14 @@
 
 Tags: #Fertilizers
 
-- **Id**: 6
+- **Id**: 7
 - **Name**: Alpine Mineral
-- **Price**: $90,000 ($90K)
+- **Price**: $9.5Sx
 - **Effect**: Increases plant tier luck and mutation roll chance
-- **Luck Multiplier**: 3.1x
-- **Mutation Bonus**: +11%
+- **Luck Multiplier**: 4.1x
+- **Mutation Bonus**: +12%
 - **Rarity**: Rare
-- **How obtained**: Fertilizer Shop (`FoodShop` UI) for $90K
+- **How obtained**: Purchased from Fertilizer Shop for $9.5Sx
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.Fertilizers.Fertilizer_6` · `ReplicatedStorage.Config.FertilizersConfig`
+- **Studio path**: `ReplicatedStorage.Fertilizers.Fertilizer_7` · `ReplicatedStorage.Config.FertilizersConfig`
 - **Notes**: Equipped via the Fertilizer Shop (`FertilizerShopClient`).

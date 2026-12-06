@@ -2,15 +2,15 @@
 
 Tags: #Slingshots
 
-- **Id**: 7
+- **Id**: 9
 - **Name**: Pinecone Catapult
-- **Price**: $420,000 ($420K)
-- **Power / Reach**: 1,280 studs
-- **Range / Target Zone**: [[Taiga]]
+- **Price**: $35Sp
+- **Power / Reach**: 1,230 studs
+- **Range / Target Zone**: [[Taiga]] (Step 2)
 - **Cooldown**: 1.4s (`GameConfig.LaunchCooldown`)
 - **Rarity**: Rare
-- **Special effect**: Reaches the Taiga biome.
-- **How obtained**: Slingshot Shop (`SlingshotShop` UI) for $420K
+- **Special effect**: Launches across Taiga toward Winter.
+- **How obtained**: Purchased from Slingshot Shop for $35Sp
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.Slingshots.Slingshot_7` · `ReplicatedStorage.Config.SlingshotsConfig`
-- **Notes**: Actual launch distance scales with power bar timing (`0.50x`–`1.50x`, capped at `1.35x` reach; `1.25x` extra on Super Launch) and player [[Traits/_Index|Active Trait]] `RangeBonus`.
+- **Studio path**: `ReplicatedStorage.Slingshots.Slingshot_9` · `ReplicatedStorage.Config.SlingshotsConfig`
+- **Notes**: Distance scales cleanly (`WEAK` `0.70x`, `OKAY` `0.84x`, `GOOD` `0.96x`, `GREAT` `1.02x`, `PERFECT` `1.07x`, `SUPER` `1.18x`) plus player [[Traits/_Index|Active Trait]] `RangeBonus`.

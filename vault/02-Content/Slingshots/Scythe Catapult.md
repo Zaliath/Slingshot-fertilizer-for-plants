@@ -2,15 +2,15 @@
 
 Tags: #Slingshots
 
-- **Id**: 15
+- **Id**: 27
 - **Name**: Scythe Catapult
-- **Price**: $55,000,000,000 ($55B)
-- **Power / Reach**: 5,145 studs
-- **Range / Target Zone**: [[Harvest Fields]]
+- **Price**: $550SxDc
+- **Power / Reach**: 5,320 studs
+- **Range / Target Zone**: [[Harvest Fields]] (Step 3)
 - **Cooldown**: 1.4s (`GameConfig.LaunchCooldown`)
 - **Rarity**: Mythic
-- **Special effect**: Soars into Harvest Fields.
-- **How obtained**: Slingshot Shop (`SlingshotShop` UI) for $55B
+- **Special effect**: Reaches the edge of Phantom Harbor.
+- **How obtained**: Purchased from Slingshot Shop for $550SxDc
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.Slingshots.Slingshot_15` · `ReplicatedStorage.Config.SlingshotsConfig`
-- **Notes**: Actual launch distance scales with power bar timing (`0.50x`–`1.50x`, capped at `1.35x` reach; `1.25x` extra on Super Launch) and player [[Traits/_Index|Active Trait]] `RangeBonus`.
+- **Studio path**: `ReplicatedStorage.Slingshots.Slingshot_27` · `ReplicatedStorage.Config.SlingshotsConfig`
+- **Notes**: Distance scales cleanly (`WEAK` `0.70x`, `OKAY` `0.84x`, `GOOD` `0.96x`, `GREAT` `1.02x`, `PERFECT` `1.07x`, `SUPER` `1.18x`) plus player [[Traits/_Index|Active Trait]] `RangeBonus`.

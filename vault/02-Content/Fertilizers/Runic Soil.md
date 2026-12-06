@@ -2,14 +2,14 @@
 
 Tags: #Fertilizers
 
-- **Id**: 12
+- **Id**: 19
 - **Name**: Runic Soil
-- **Price**: $410,000,000 ($410M)
+- **Price**: $4.7TDc
 - **Effect**: Increases plant tier luck and mutation roll chance
-- **Luck Multiplier**: 12.2x
-- **Mutation Bonus**: +29%
+- **Luck Multiplier**: 32.5x
+- **Mutation Bonus**: +36%
 - **Rarity**: Legendary
-- **How obtained**: Fertilizer Shop (`FoodShop` UI) for $410M
+- **How obtained**: Purchased from Fertilizer Shop for $4.7TDc
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.Fertilizers.Fertilizer_12` · `ReplicatedStorage.Config.FertilizersConfig`
+- **Studio path**: `ReplicatedStorage.Fertilizers.Fertilizer_19` · `ReplicatedStorage.Config.FertilizersConfig`
 - **Notes**: Equipped via the Fertilizer Shop (`FertilizerShopClient`).

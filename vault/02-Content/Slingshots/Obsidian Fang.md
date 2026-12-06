@@ -2,15 +2,15 @@
 
 Tags: #Slingshots
 
-- **Id**: 9
+- **Id**: 13
 - **Name**: Obsidian Fang
-- **Price**: $6,500,000 ($6.5M)
-- **Power / Reach**: 1,785 studs
-- **Range / Target Zone**: [[Prehistoric Forest]]
+- **Price**: $270No
+- **Power / Reach**: 1,755 studs
+- **Range / Target Zone**: [[Prehistoric Forest]] (Step 2)
 - **Cooldown**: 1.4s (`GameConfig.LaunchCooldown`)
 - **Rarity**: Epic
-- **Special effect**: Reaches the Prehistoric Forest.
-- **How obtained**: Slingshot Shop (`SlingshotShop` UI) for $6.5M
+- **Special effect**: Pierces deep Prehistoric canopies.
+- **How obtained**: Purchased from Slingshot Shop for $270No
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.Slingshots.Slingshot_9` · `ReplicatedStorage.Config.SlingshotsConfig`
-- **Notes**: Actual launch distance scales with power bar timing (`0.50x`–`1.50x`, capped at `1.35x` reach; `1.25x` extra on Super Launch) and player [[Traits/_Index|Active Trait]] `RangeBonus`.
+- **Studio path**: `ReplicatedStorage.Slingshots.Slingshot_13` · `ReplicatedStorage.Config.SlingshotsConfig`
+- **Notes**: Distance scales cleanly (`WEAK` `0.70x`, `OKAY` `0.84x`, `GOOD` `0.96x`, `GREAT` `1.02x`, `PERFECT` `1.07x`, `SUPER` `1.18x`) plus player [[Traits/_Index|Active Trait]] `RangeBonus`.

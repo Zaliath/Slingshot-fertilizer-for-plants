@@ -2,14 +2,14 @@
 
 Tags: #Fertilizers
 
-- **Id**: 16
+- **Id**: 30
 - **Name**: Ectoplasm Feed
-- **Price**: $240,000,000,000 ($240B)
+- **Price**: $1.2OcDc
 - **Effect**: Increases plant tier luck and mutation roll chance
-- **Luck Multiplier**: 27.0x
-- **Mutation Bonus**: +41%
+- **Luck Multiplier**: 124x
+- **Mutation Bonus**: +55%
 - **Rarity**: Mythic
-- **How obtained**: Fertilizer Shop (`FoodShop` UI) for $240B
+- **How obtained**: Purchased from Fertilizer Shop for $1.2OcDc
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.Fertilizers.Fertilizer_16` · `ReplicatedStorage.Config.FertilizersConfig`
+- **Studio path**: `ReplicatedStorage.Fertilizers.Fertilizer_30` · `ReplicatedStorage.Config.FertilizersConfig`
 - **Notes**: Equipped via the Fertilizer Shop (`FertilizerShopClient`).

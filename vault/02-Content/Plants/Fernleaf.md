@@ -12,4 +12,4 @@ Tags: #Plants
 - **Sell value**: $294 ($294)
 - **Status**: built
 - **Studio path**: `ReplicatedStorage.ExoticPlants.Plant_1_2` · `ReplicatedStorage.Config.ExoticPlantsConfig`
-- **Notes**: Final income scales with [[Mutations/_Index|Mutation]] multiplier, [[Sizes/_Index|Size]] multiplier, 2x Cash GamePass, and active server cash boost.
+- **Notes**: Final income scales with [[Mutations/_Index|Mutation]] multiplier, [[Sizes/_Index|Size]] multiplier, 2x Cash GamePass, Friend Boost, Roblox Premium, and active server cash boost.

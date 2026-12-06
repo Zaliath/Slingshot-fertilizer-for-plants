@@ -2,14 +2,14 @@
 
 Tags: #Fertilizers
 
-- **Id**: 10
+- **Id**: 15
 - **Name**: Abyssal Brine
-- **Price**: $22,000,000 ($22M)
+- **Price**: $600Dc
 - **Effect**: Increases plant tier luck and mutation roll chance
-- **Luck Multiplier**: 7.8x
-- **Mutation Bonus**: +23%
+- **Luck Multiplier**: 17.5x
+- **Mutation Bonus**: +28%
 - **Rarity**: Epic
-- **How obtained**: Fertilizer Shop (`FoodShop` UI) for $22M
+- **How obtained**: Purchased from Fertilizer Shop for $600Dc
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.Fertilizers.Fertilizer_10` · `ReplicatedStorage.Config.FertilizersConfig`
+- **Studio path**: `ReplicatedStorage.Fertilizers.Fertilizer_15` · `ReplicatedStorage.Config.FertilizersConfig`
 - **Notes**: Equipped via the Fertilizer Shop (`FertilizerShopClient`).

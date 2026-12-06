@@ -8,8 +8,8 @@ Tags: #Plants
 - **Tier**: 3 (Drop weight: 7%)
 - **Rarity**: Secret
 - **Grow time**: N/A — caught directly via slingshot launch
-- **Base money/s**: $119,864,046/s ($119.86M/s)
-- **Sell value**: $1,678,096,644 ($1.68B)
+- **Base money/s**: $13.93TDc/s ($13.93TDc/s)
+- **Sell value**: $195.06TDc ($195.06TDc)
 - **Status**: built
 - **Studio path**: `ReplicatedStorage.ExoticPlants.Plant_13_3` · `ReplicatedStorage.Config.ExoticPlantsConfig`
-- **Notes**: Final income scales with [[Mutations/_Index|Mutation]] multiplier, [[Sizes/_Index|Size]] multiplier, 2x Cash GamePass, and active server cash boost.
+- **Notes**: Final income scales with [[Mutations/_Index|Mutation]] multiplier, [[Sizes/_Index|Size]] multiplier, 2x Cash GamePass, Friend Boost, Roblox Premium, and active server cash boost.

@@ -4,12 +4,12 @@ Tags: #Fertilizers
 
 - **Id**: 4
 - **Name**: Rainforest Guano
-- **Price**: $6,800 ($6.8K)
+- **Price**: $850B
 - **Effect**: Increases plant tier luck and mutation roll chance
-- **Luck Multiplier**: 1.95x
+- **Luck Multiplier**: 2.1x
 - **Mutation Bonus**: +6%
 - **Rarity**: Uncommon
-- **How obtained**: Fertilizer Shop (`FoodShop` UI) for $6.8K
+- **How obtained**: Purchased from Fertilizer Shop for $850B
 - **Status**: built
 - **Studio path**: `ReplicatedStorage.Fertilizers.Fertilizer_4` · `ReplicatedStorage.Config.FertilizersConfig`
 - **Notes**: Equipped via the Fertilizer Shop (`FertilizerShopClient`).

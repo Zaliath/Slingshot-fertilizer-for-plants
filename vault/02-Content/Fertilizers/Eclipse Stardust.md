@@ -2,14 +2,14 @@
 
 Tags: #Fertilizers
 
-- **Id**: 19
+- **Id**: 39
 - **Name**: Eclipse Stardust
-- **Price**: $42,000,000,000,000 ($42T)
+- **Price**: $27UVg
 - **Effect**: Increases plant tier luck and mutation roll chance
-- **Luck Multiplier**: 48.0x
-- **Mutation Bonus**: +52%
+- **Luck Multiplier**: 240x
+- **Mutation Bonus**: +66%
 - **Rarity**: Exotic
-- **How obtained**: Fertilizer Shop (`FoodShop` UI) for $42T
+- **How obtained**: Purchased from Fertilizer Shop for $27UVg
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.Fertilizers.Fertilizer_19` · `ReplicatedStorage.Config.FertilizersConfig`
+- **Studio path**: `ReplicatedStorage.Fertilizers.Fertilizer_39` · `ReplicatedStorage.Config.FertilizersConfig`
 - **Notes**: Equipped via the Fertilizer Shop (`FertilizerShopClient`).

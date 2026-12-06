@@ -2,14 +2,14 @@
 
 Tags: #Fertilizers
 
-- **Id**: 15
+- **Id**: 27
 - **Name**: Golden Manure
-- **Price**: $46,000,000,000 ($46B)
+- **Price**: $430SxDc
 - **Effect**: Increases plant tier luck and mutation roll chance
-- **Luck Multiplier**: 22.5x
-- **Mutation Bonus**: +38%
+- **Luck Multiplier**: 90x
+- **Mutation Bonus**: +50%
 - **Rarity**: Mythic
-- **How obtained**: Fertilizer Shop (`FoodShop` UI) for $46B
+- **How obtained**: Purchased from Fertilizer Shop for $430SxDc
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.Fertilizers.Fertilizer_15` · `ReplicatedStorage.Config.FertilizersConfig`
+- **Studio path**: `ReplicatedStorage.Fertilizers.Fertilizer_27` · `ReplicatedStorage.Config.FertilizersConfig`
 - **Notes**: Equipped via the Fertilizer Shop (`FertilizerShopClient`).

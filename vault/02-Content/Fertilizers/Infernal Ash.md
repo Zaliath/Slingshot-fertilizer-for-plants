@@ -2,14 +2,14 @@
 
 Tags: #Fertilizers
 
-- **Id**: 11
+- **Id**: 17
 - **Name**: Infernal Ash
-- **Price**: $92,000,000 ($92M)
+- **Price**: $1.6DDc
 - **Effect**: Increases plant tier luck and mutation roll chance
-- **Luck Multiplier**: 9.8x
-- **Mutation Bonus**: +26%
+- **Luck Multiplier**: 24x
+- **Mutation Bonus**: +32%
 - **Rarity**: Legendary
-- **How obtained**: Fertilizer Shop (`FoodShop` UI) for $92M
+- **How obtained**: Purchased from Fertilizer Shop for $1.6DDc
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.Fertilizers.Fertilizer_11` · `ReplicatedStorage.Config.FertilizersConfig`
+- **Studio path**: `ReplicatedStorage.Fertilizers.Fertilizer_17` · `ReplicatedStorage.Config.FertilizersConfig`
 - **Notes**: Equipped via the Fertilizer Shop (`FertilizerShopClient`).

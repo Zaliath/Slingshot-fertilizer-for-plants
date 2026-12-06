@@ -2,14 +2,14 @@
 
 Tags: #Fertilizers
 
-- **Id**: 17
+- **Id**: 33
 - **Name**: Isotope Pellets
-- **Price**: $1,300,000,000,000 ($1.3T)
+- **Price**: $3.4NoDc
 - **Effect**: Increases plant tier luck and mutation roll chance
-- **Luck Multiplier**: 32.5x
-- **Mutation Bonus**: +44%
+- **Luck Multiplier**: 168x
+- **Mutation Bonus**: +59%
 - **Rarity**: Secret
-- **How obtained**: Fertilizer Shop (`FoodShop` UI) for $1.3T
+- **How obtained**: Purchased from Fertilizer Shop for $3.4NoDc
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.Fertilizers.Fertilizer_17` · `ReplicatedStorage.Config.FertilizersConfig`
+- **Studio path**: `ReplicatedStorage.Fertilizers.Fertilizer_33` · `ReplicatedStorage.Config.FertilizersConfig`
 - **Notes**: Equipped via the Fertilizer Shop (`FertilizerShopClient`).
