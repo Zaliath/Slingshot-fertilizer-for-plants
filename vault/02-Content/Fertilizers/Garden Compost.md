@@ -11,5 +11,5 @@ Tags: #Fertilizers
 - **Rarity**: Common
 - **How obtained**: Starter fertilizer (owned by default); also listed in Fertilizer Shop
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.Fertilizers.Fertilizer_1` · `ReplicatedStorage.Config.FertilizersConfig`
+- **Studio path**: `ReplicatedStorage.Fertilizers.Garden Compost` · `ReplicatedStorage.Config.FertilizersConfig`
 - **Notes**: Equipped via the Fertilizer Shop (`FertilizerShopClient`).

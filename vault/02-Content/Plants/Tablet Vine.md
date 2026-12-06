@@ -11,5 +11,5 @@ Tags: #Plants
 - **Base money/s**: $663.48UDc/s ($663.48UDc/s)
 - **Sell value**: $9.29DDc ($9.29DDc)
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.ExoticPlants.Plant_12_1` · `ReplicatedStorage.Config.ExoticPlantsConfig`
+- **Studio path**: `ReplicatedStorage.ExoticPlants.Tablet Vine` · `ReplicatedStorage.Config.ExoticPlantsConfig`
 - **Notes**: Final income scales with [[Mutations/_Index|Mutation]] multiplier, [[Sizes/_Index|Size]] multiplier, 2x Cash GamePass, Friend Boost, Roblox Premium, and active server cash boost.

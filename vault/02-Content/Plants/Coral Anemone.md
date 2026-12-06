@@ -11,5 +11,5 @@ Tags: #Plants
 - **Base money/s**: $1.28Qa/s ($1.28Qa/s)
 - **Sell value**: $17.9Qa ($17.9Qa)
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.ExoticPlants.Plant_5_2` · `ReplicatedStorage.Config.ExoticPlantsConfig`
+- **Studio path**: `ReplicatedStorage.ExoticPlants.Coral Anemone` · `ReplicatedStorage.Config.ExoticPlantsConfig`
 - **Notes**: Final income scales with [[Mutations/_Index|Mutation]] multiplier, [[Sizes/_Index|Size]] multiplier, 2x Cash GamePass, Friend Boost, Roblox Premium, and active server cash boost.

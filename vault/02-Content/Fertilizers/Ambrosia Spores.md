@@ -11,5 +11,5 @@ Tags: #Fertilizers
 - **Rarity**: Legendary
 - **How obtained**: Purchased from Fertilizer Shop for $13QaDc
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.Fertilizers.Fertilizer_21` · `ReplicatedStorage.Config.FertilizersConfig`
+- **Studio path**: `ReplicatedStorage.Fertilizers.Ambrosia Spores` · `ReplicatedStorage.Config.FertilizersConfig`
 - **Notes**: Equipped via the Fertilizer Shop (`FertilizerShopClient`).

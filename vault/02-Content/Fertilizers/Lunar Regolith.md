@@ -11,5 +11,5 @@ Tags: #Fertilizers
 - **Rarity**: Exotic
 - **How obtained**: Purchased from Fertilizer Shop for $28Vg
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.Fertilizers.Fertilizer_37` · `ReplicatedStorage.Config.FertilizersConfig`
+- **Studio path**: `ReplicatedStorage.Fertilizers.Lunar Regolith` · `ReplicatedStorage.Config.FertilizersConfig`
 - **Notes**: Equipped via the Fertilizer Shop (`FertilizerShopClient`).

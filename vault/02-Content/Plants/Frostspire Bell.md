@@ -11,5 +11,5 @@ Tags: #Plants
 - **Base money/s**: $3.58Qi/s ($3.58Qi/s)
 - **Sell value**: $50.12Qi ($50.12Qi)
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.ExoticPlants.Plant_6_2` · `ReplicatedStorage.Config.ExoticPlantsConfig`
+- **Studio path**: `ReplicatedStorage.ExoticPlants.Frostspire Bell` · `ReplicatedStorage.Config.ExoticPlantsConfig`
 - **Notes**: Final income scales with [[Mutations/_Index|Mutation]] multiplier, [[Sizes/_Index|Size]] multiplier, 2x Cash GamePass, Friend Boost, Roblox Premium, and active server cash boost.

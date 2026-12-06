@@ -11,5 +11,5 @@ Tags: #Plants
 - **Base money/s**: $168K/s ($168K/s)
 - **Sell value**: $2.35M ($2.35M)
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.ExoticPlants.Plant_2_3` · `ReplicatedStorage.Config.ExoticPlantsConfig`
+- **Studio path**: `ReplicatedStorage.ExoticPlants.Sunfire Baobab` · `ReplicatedStorage.Config.ExoticPlantsConfig`
 - **Notes**: Final income scales with [[Mutations/_Index|Mutation]] multiplier, [[Sizes/_Index|Size]] multiplier, 2x Cash GamePass, Friend Boost, Roblox Premium, and active server cash boost.

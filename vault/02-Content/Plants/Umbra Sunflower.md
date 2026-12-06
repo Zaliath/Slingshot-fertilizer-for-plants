@@ -11,5 +11,5 @@ Tags: #Plants
 - **Base money/s**: $2.33Vg/s ($2.33Vg/s)
 - **Sell value**: $32.59Vg ($32.59Vg)
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.ExoticPlants.Plant_19_2` · `ReplicatedStorage.Config.ExoticPlantsConfig`
+- **Studio path**: `ReplicatedStorage.ExoticPlants.Umbra Sunflower` · `ReplicatedStorage.Config.ExoticPlantsConfig`
 - **Notes**: Final income scales with [[Mutations/_Index|Mutation]] multiplier, [[Sizes/_Index|Size]] multiplier, 2x Cash GamePass, Friend Boost, Roblox Premium, and active server cash boost.

@@ -11,5 +11,5 @@ Tags: #Fertilizers
 - **Rarity**: Epic
 - **How obtained**: Purchased from Fertilizer Shop for $600Dc
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.Fertilizers.Fertilizer_15` · `ReplicatedStorage.Config.FertilizersConfig`
+- **Studio path**: `ReplicatedStorage.Fertilizers.Abyssal Brine` · `ReplicatedStorage.Config.FertilizersConfig`
 - **Notes**: Equipped via the Fertilizer Shop (`FertilizerShopClient`).

@@ -11,5 +11,5 @@ Tags: #Plants
 - **Base money/s**: $37.87QiDc/s ($37.87QiDc/s)
 - **Sell value**: $530.16QiDc ($530.16QiDc)
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.ExoticPlants.Plant_15_2` · `ReplicatedStorage.Config.ExoticPlantsConfig`
+- **Studio path**: `ReplicatedStorage.ExoticPlants.Jackpot Pumpkin` · `ReplicatedStorage.Config.ExoticPlantsConfig`
 - **Notes**: Final income scales with [[Mutations/_Index|Mutation]] multiplier, [[Sizes/_Index|Size]] multiplier, 2x Cash GamePass, Friend Boost, Roblox Premium, and active server cash boost.

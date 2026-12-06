@@ -11,5 +11,5 @@ Tags: #Plants
 - **Base money/s**: $6.71Vg/s ($6.71Vg/s)
 - **Sell value**: $94Vg ($94Vg)
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.ExoticPlants.Plant_19_3` · `ReplicatedStorage.Config.ExoticPlantsConfig`
+- **Studio path**: `ReplicatedStorage.ExoticPlants.Eclipse Crownflower` · `ReplicatedStorage.Config.ExoticPlantsConfig`
 - **Notes**: Final income scales with [[Mutations/_Index|Mutation]] multiplier, [[Sizes/_Index|Size]] multiplier, 2x Cash GamePass, Friend Boost, Roblox Premium, and active server cash boost.

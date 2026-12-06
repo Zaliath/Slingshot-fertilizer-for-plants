@@ -11,5 +11,5 @@ Tags: #Fertilizers
 - **Rarity**: Mythic
 - **How obtained**: Purchased from Fertilizer Shop for $150QaDc
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.Fertilizers.Fertilizer_22` · `ReplicatedStorage.Config.FertilizersConfig`
+- **Studio path**: `ReplicatedStorage.Fertilizers.Dusk Mulch` · `ReplicatedStorage.Config.FertilizersConfig`
 - **Notes**: Equipped via the Fertilizer Shop (`FertilizerShopClient`).

@@ -11,5 +11,5 @@ Tags: #Fertilizers
 - **Rarity**: Legendary
 - **How obtained**: Purchased from Fertilizer Shop for $1.6DDc
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.Fertilizers.Fertilizer_17` · `ReplicatedStorage.Config.FertilizersConfig`
+- **Studio path**: `ReplicatedStorage.Fertilizers.Infernal Ash` · `ReplicatedStorage.Config.FertilizersConfig`
 - **Notes**: Equipped via the Fertilizer Shop (`FertilizerShopClient`).

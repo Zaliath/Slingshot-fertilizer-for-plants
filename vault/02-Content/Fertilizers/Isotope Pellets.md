@@ -11,5 +11,5 @@ Tags: #Fertilizers
 - **Rarity**: Secret
 - **How obtained**: Purchased from Fertilizer Shop for $3.4NoDc
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.Fertilizers.Fertilizer_33` · `ReplicatedStorage.Config.FertilizersConfig`
+- **Studio path**: `ReplicatedStorage.Fertilizers.Isotope Pellets` · `ReplicatedStorage.Config.FertilizersConfig`
 - **Notes**: Equipped via the Fertilizer Shop (`FertilizerShopClient`).

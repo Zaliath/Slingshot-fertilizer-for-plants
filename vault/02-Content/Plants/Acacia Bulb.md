@@ -11,5 +11,5 @@ Tags: #Plants
 - **Base money/s**: $22.4K/s ($22.4K/s)
 - **Sell value**: $313.6K ($313.6K)
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.ExoticPlants.Plant_2_1` · `ReplicatedStorage.Config.ExoticPlantsConfig`
+- **Studio path**: `ReplicatedStorage.ExoticPlants.Acacia Bulb` · `ReplicatedStorage.Config.ExoticPlantsConfig`
 - **Notes**: Final income scales with [[Mutations/_Index|Mutation]] multiplier, [[Sizes/_Index|Size]] multiplier, 2x Cash GamePass, Friend Boost, Roblox Premium, and active server cash boost.

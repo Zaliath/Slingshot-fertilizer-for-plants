@@ -12,5 +12,5 @@ Tags: #Slingshots
 - **Special effect**: Guarantees reaching Ancient Ruins.
 - **How obtained**: Purchased from Slingshot Shop for $11DDc
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.Slingshots.Slingshot_18` · `ReplicatedStorage.Config.SlingshotsConfig`
+- **Studio path**: `ReplicatedStorage.Slingshots.Sandstone Crossbow` · `ReplicatedStorage.Config.SlingshotsConfig`
 - **Notes**: Distance scales cleanly (`WEAK` `0.70x`, `OKAY` `0.84x`, `GOOD` `0.96x`, `GREAT` `1.02x`, `PERFECT` `1.07x`, `SUPER` `1.18x`) plus player [[Traits/_Index|Active Trait]] `RangeBonus`.

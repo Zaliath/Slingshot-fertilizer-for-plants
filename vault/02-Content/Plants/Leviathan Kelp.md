@@ -11,5 +11,5 @@ Tags: #Plants
 - **Base money/s**: $634.71No/s ($634.71No/s)
 - **Sell value**: $8.89Dc ($8.89Dc)
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.ExoticPlants.Plant_10_3` · `ReplicatedStorage.Config.ExoticPlantsConfig`
+- **Studio path**: `ReplicatedStorage.ExoticPlants.Leviathan Kelp` · `ReplicatedStorage.Config.ExoticPlantsConfig`
 - **Notes**: Final income scales with [[Mutations/_Index|Mutation]] multiplier, [[Sizes/_Index|Size]] multiplier, 2x Cash GamePass, Friend Boost, Roblox Premium, and active server cash boost.

@@ -11,5 +11,5 @@ Tags: #Fertilizers
 - **Rarity**: Epic
 - **How obtained**: Purchased from Fertilizer Shop for $75Oc
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.Fertilizers.Fertilizer_11` · `ReplicatedStorage.Config.FertilizersConfig`
+- **Studio path**: `ReplicatedStorage.Fertilizers.Glacial Nitre` · `ReplicatedStorage.Config.FertilizersConfig`
 - **Notes**: Equipped via the Fertilizer Shop (`FertilizerShopClient`).

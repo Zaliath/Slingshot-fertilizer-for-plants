@@ -11,5 +11,5 @@ Tags: #Fertilizers
 - **Rarity**: Mythic
 - **How obtained**: Purchased from Fertilizer Shop for $430SxDc
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.Fertilizers.Fertilizer_27` · `ReplicatedStorage.Config.FertilizersConfig`
+- **Studio path**: `ReplicatedStorage.Fertilizers.Golden Manure` · `ReplicatedStorage.Config.FertilizersConfig`
 - **Notes**: Equipped via the Fertilizer Shop (`FertilizerShopClient`).

@@ -11,5 +11,5 @@ Tags: #Plants
 - **Base money/s**: $616.09Dc/s ($616.09Dc/s)
 - **Sell value**: $8.63UDc ($8.63UDc)
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.ExoticPlants.Plant_11_2` · `ReplicatedStorage.Config.ExoticPlantsConfig`
+- **Studio path**: `ReplicatedStorage.ExoticPlants.Magma Poppy` · `ReplicatedStorage.Config.ExoticPlantsConfig`
 - **Notes**: Final income scales with [[Mutations/_Index|Mutation]] multiplier, [[Sizes/_Index|Size]] multiplier, 2x Cash GamePass, Friend Boost, Roblox Premium, and active server cash boost.

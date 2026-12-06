@@ -11,5 +11,5 @@ Tags: #Plants
 - **Base money/s**: $21/s ($21/s)
 - **Sell value**: $294 ($294)
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.ExoticPlants.Plant_1_2` · `ReplicatedStorage.Config.ExoticPlantsConfig`
+- **Studio path**: `ReplicatedStorage.ExoticPlants.Fernleaf` · `ReplicatedStorage.Config.ExoticPlantsConfig`
 - **Notes**: Final income scales with [[Mutations/_Index|Mutation]] multiplier, [[Sizes/_Index|Size]] multiplier, 2x Cash GamePass, Friend Boost, Roblox Premium, and active server cash boost.

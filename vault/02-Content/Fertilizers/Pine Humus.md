@@ -11,5 +11,5 @@ Tags: #Fertilizers
 - **Rarity**: Rare
 - **How obtained**: Purchased from Fertilizer Shop for $48Sx
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.Fertilizers.Fertilizer_8` · `ReplicatedStorage.Config.FertilizersConfig`
+- **Studio path**: `ReplicatedStorage.Fertilizers.Pine Humus` · `ReplicatedStorage.Config.FertilizersConfig`
 - **Notes**: Equipped via the Fertilizer Shop (`FertilizerShopClient`).

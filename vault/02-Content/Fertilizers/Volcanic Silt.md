@@ -11,5 +11,5 @@ Tags: #Fertilizers
 - **Rarity**: Epic
 - **How obtained**: Purchased from Fertilizer Shop for $380Oc
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.Fertilizers.Fertilizer_12` · `ReplicatedStorage.Config.FertilizersConfig`
+- **Studio path**: `ReplicatedStorage.Fertilizers.Volcanic Silt` · `ReplicatedStorage.Config.FertilizersConfig`
 - **Notes**: Equipped via the Fertilizer Shop (`FertilizerShopClient`).

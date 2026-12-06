@@ -11,5 +11,5 @@ Tags: #Plants
 - **Base money/s**: $1.38Qi/s ($1.38Qi/s)
 - **Sell value**: $19.28Qi ($19.28Qi)
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.ExoticPlants.Plant_6_1` · `ReplicatedStorage.Config.ExoticPlantsConfig`
+- **Studio path**: `ReplicatedStorage.ExoticPlants.Crag Daisy` · `ReplicatedStorage.Config.ExoticPlantsConfig`
 - **Notes**: Final income scales with [[Mutations/_Index|Mutation]] multiplier, [[Sizes/_Index|Size]] multiplier, 2x Cash GamePass, Friend Boost, Roblox Premium, and active server cash boost.

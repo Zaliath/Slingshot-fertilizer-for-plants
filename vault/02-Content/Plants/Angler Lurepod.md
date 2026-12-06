@@ -11,5 +11,5 @@ Tags: #Plants
 - **Base money/s**: $220.03No/s ($220.03No/s)
 - **Sell value**: $3.08Dc ($3.08Dc)
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.ExoticPlants.Plant_10_2` · `ReplicatedStorage.Config.ExoticPlantsConfig`
+- **Studio path**: `ReplicatedStorage.ExoticPlants.Angler Lurepod` · `ReplicatedStorage.Config.ExoticPlantsConfig`
 - **Notes**: Final income scales with [[Mutations/_Index|Mutation]] multiplier, [[Sizes/_Index|Size]] multiplier, 2x Cash GamePass, Friend Boost, Roblox Premium, and active server cash boost.

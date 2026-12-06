@@ -11,5 +11,5 @@ Tags: #Fertilizers
 - **Rarity**: Mythic
 - **How obtained**: Purchased from Fertilizer Shop for $1.2OcDc
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.Fertilizers.Fertilizer_30` · `ReplicatedStorage.Config.FertilizersConfig`
+- **Studio path**: `ReplicatedStorage.Fertilizers.Ectoplasm Feed` · `ReplicatedStorage.Config.FertilizersConfig`
 - **Notes**: Equipped via the Fertilizer Shop (`FertilizerShopClient`).

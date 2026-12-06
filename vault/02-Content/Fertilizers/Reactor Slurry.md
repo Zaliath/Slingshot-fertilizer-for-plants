@@ -11,5 +11,5 @@ Tags: #Fertilizers
 - **Rarity**: Secret
 - **How obtained**: Purchased from Fertilizer Shop for $450OcDc
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.Fertilizers.Fertilizer_32` · `ReplicatedStorage.Config.FertilizersConfig`
+- **Studio path**: `ReplicatedStorage.Fertilizers.Reactor Slurry` · `ReplicatedStorage.Config.FertilizersConfig`
 - **Notes**: Equipped via the Fertilizer Shop (`FertilizerShopClient`).

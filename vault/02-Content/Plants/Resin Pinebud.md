@@ -11,5 +11,5 @@ Tags: #Plants
 - **Base money/s**: $10.02Sx/s ($10.02Sx/s)
 - **Sell value**: $140.33Sx ($140.33Sx)
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.ExoticPlants.Plant_7_2` · `ReplicatedStorage.Config.ExoticPlantsConfig`
+- **Studio path**: `ReplicatedStorage.ExoticPlants.Resin Pinebud` · `ReplicatedStorage.Config.ExoticPlantsConfig`
 - **Notes**: Final income scales with [[Mutations/_Index|Mutation]] multiplier, [[Sizes/_Index|Size]] multiplier, 2x Cash GamePass, Friend Boost, Roblox Premium, and active server cash boost.

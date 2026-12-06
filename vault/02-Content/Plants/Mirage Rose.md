@@ -11,5 +11,5 @@ Tags: #Plants
 - **Base money/s**: $163.07M/s ($163.07M/s)
 - **Sell value**: $2.28B ($2.28B)
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.ExoticPlants.Plant_3_2` · `ReplicatedStorage.Config.ExoticPlantsConfig`
+- **Studio path**: `ReplicatedStorage.ExoticPlants.Mirage Rose` · `ReplicatedStorage.Config.ExoticPlantsConfig`
 - **Notes**: Final income scales with [[Mutations/_Index|Mutation]] multiplier, [[Sizes/_Index|Size]] multiplier, 2x Cash GamePass, Friend Boost, Roblox Premium, and active server cash boost.

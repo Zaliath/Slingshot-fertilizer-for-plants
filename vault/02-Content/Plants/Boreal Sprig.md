@@ -11,5 +11,5 @@ Tags: #Plants
 - **Base money/s**: $3.86Sx/s ($3.86Sx/s)
 - **Sell value**: $53.97Sx ($53.97Sx)
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.ExoticPlants.Plant_7_1` · `ReplicatedStorage.Config.ExoticPlantsConfig`
+- **Studio path**: `ReplicatedStorage.ExoticPlants.Boreal Sprig` · `ReplicatedStorage.Config.ExoticPlantsConfig`
 - **Notes**: Final income scales with [[Mutations/_Index|Mutation]] multiplier, [[Sizes/_Index|Size]] multiplier, 2x Cash GamePass, Friend Boost, Roblox Premium, and active server cash boost.

@@ -11,5 +11,5 @@ Tags: #Fertilizers
 - **Rarity**: Mythic
 - **How obtained**: Purchased from Fertilizer Shop for $1.2SpDc
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.Fertilizers.Fertilizer_28` · `ReplicatedStorage.Config.FertilizersConfig`
+- **Studio path**: `ReplicatedStorage.Fertilizers.Fog Brine` · `ReplicatedStorage.Config.FertilizersConfig`
 - **Notes**: Equipped via the Fertilizer Shop (`FertilizerShopClient`).

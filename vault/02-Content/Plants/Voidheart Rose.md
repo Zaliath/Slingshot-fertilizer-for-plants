@@ -11,5 +11,5 @@ Tags: #Plants
 - **Base money/s**: $39.01QaDc/s ($39.01QaDc/s)
 - **Sell value**: $546.18QaDc ($546.18QaDc)
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.ExoticPlants.Plant_14_3` · `ReplicatedStorage.Config.ExoticPlantsConfig`
+- **Studio path**: `ReplicatedStorage.ExoticPlants.Voidheart Rose` · `ReplicatedStorage.Config.ExoticPlantsConfig`
 - **Notes**: Final income scales with [[Mutations/_Index|Mutation]] multiplier, [[Sizes/_Index|Size]] multiplier, 2x Cash GamePass, Friend Boost, Roblox Premium, and active server cash boost.

@@ -11,5 +11,5 @@ Tags: #Fertilizers
 - **Rarity**: Exotic
 - **How obtained**: Purchased from Fertilizer Shop for $3.5UVg
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.Fertilizers.Fertilizer_38` · `ReplicatedStorage.Config.FertilizersConfig`
+- **Studio path**: `ReplicatedStorage.Fertilizers.Corona Ash` · `ReplicatedStorage.Config.FertilizersConfig`
 - **Notes**: Equipped via the Fertilizer Shop (`FertilizerShopClient`).

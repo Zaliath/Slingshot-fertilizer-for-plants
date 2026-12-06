@@ -11,5 +11,5 @@ Tags: #Fertilizers
 - **Rarity**: Secret
 - **How obtained**: Purchased from Fertilizer Shop for $3.5OcDc
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.Fertilizers.Fertilizer_31` · `ReplicatedStorage.Config.FertilizersConfig`
+- **Studio path**: `ReplicatedStorage.Fertilizers.Radium Grit` · `ReplicatedStorage.Config.FertilizersConfig`
 - **Notes**: Equipped via the Fertilizer Shop (`FertilizerShopClient`).

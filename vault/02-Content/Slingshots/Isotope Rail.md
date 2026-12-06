@@ -12,5 +12,5 @@ Tags: #Slingshots
 - **Special effect**: Reaches the Cursed Carnival gate.
 - **How obtained**: Purchased from Slingshot Shop for $4.3NoDc
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.Slingshots.Slingshot_33` · `ReplicatedStorage.Config.SlingshotsConfig`
+- **Studio path**: `ReplicatedStorage.Slingshots.Isotope Rail` · `ReplicatedStorage.Config.SlingshotsConfig`
 - **Notes**: Distance scales cleanly (`WEAK` `0.70x`, `OKAY` `0.84x`, `GOOD` `0.96x`, `GREAT` `1.02x`, `PERFECT` `1.07x`, `SUPER` `1.18x`) plus player [[Traits/_Index|Active Trait]] `RangeBonus`.

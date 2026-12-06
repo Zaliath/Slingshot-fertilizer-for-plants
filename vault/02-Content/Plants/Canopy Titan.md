@@ -11,5 +11,5 @@ Tags: #Plants
 - **Base money/s**: $1.32T/s ($1.32T/s)
 - **Sell value**: $18.44T ($18.44T)
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.ExoticPlants.Plant_4_3` · `ReplicatedStorage.Config.ExoticPlantsConfig`
+- **Studio path**: `ReplicatedStorage.ExoticPlants.Canopy Titan` · `ReplicatedStorage.Config.ExoticPlantsConfig`
 - **Notes**: Final income scales with [[Mutations/_Index|Mutation]] multiplier, [[Sizes/_Index|Size]] multiplier, 2x Cash GamePass, Friend Boost, Roblox Premium, and active server cash boost.

@@ -11,5 +11,5 @@ Tags: #Fertilizers
 - **Rarity**: Legendary
 - **How obtained**: Purchased from Fertilizer Shop for $4.7TDc
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.Fertilizers.Fertilizer_19` · `ReplicatedStorage.Config.FertilizersConfig`
+- **Studio path**: `ReplicatedStorage.Fertilizers.Runic Soil` · `ReplicatedStorage.Config.FertilizersConfig`
 - **Notes**: Equipped via the Fertilizer Shop (`FertilizerShopClient`).

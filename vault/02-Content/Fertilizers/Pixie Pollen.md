@@ -11,5 +11,5 @@ Tags: #Fertilizers
 - **Rarity**: Legendary
 - **How obtained**: Purchased from Fertilizer Shop for $24TDc
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.Fertilizers.Fertilizer_20` · `ReplicatedStorage.Config.FertilizersConfig`
+- **Studio path**: `ReplicatedStorage.Fertilizers.Pixie Pollen` · `ReplicatedStorage.Config.FertilizersConfig`
 - **Notes**: Equipped via the Fertilizer Shop (`FertilizerShopClient`).

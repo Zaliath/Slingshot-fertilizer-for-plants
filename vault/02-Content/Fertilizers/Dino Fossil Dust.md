@@ -11,5 +11,5 @@ Tags: #Fertilizers
 - **Rarity**: Epic
 - **How obtained**: Purchased from Fertilizer Shop for $210No
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.Fertilizers.Fertilizer_13` · `ReplicatedStorage.Config.FertilizersConfig`
+- **Studio path**: `ReplicatedStorage.Fertilizers.Dino Fossil Dust` · `ReplicatedStorage.Config.FertilizersConfig`
 - **Notes**: Equipped via the Fertilizer Shop (`FertilizerShopClient`).

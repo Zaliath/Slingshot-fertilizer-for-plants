@@ -11,5 +11,5 @@ Tags: #Fertilizers
 - **Rarity**: Rare
 - **How obtained**: Purchased from Fertilizer Shop for $27Sp
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.Fertilizers.Fertilizer_9` · `ReplicatedStorage.Config.FertilizersConfig`
+- **Studio path**: `ReplicatedStorage.Fertilizers.Amber Peat` · `ReplicatedStorage.Config.FertilizersConfig`
 - **Notes**: Equipped via the Fertilizer Shop (`FertilizerShopClient`).

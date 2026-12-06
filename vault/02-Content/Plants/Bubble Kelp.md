@@ -11,5 +11,5 @@ Tags: #Plants
 - **Base money/s**: $491.72T/s ($491.72T/s)
 - **Sell value**: $6.88Qa ($6.88Qa)
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.ExoticPlants.Plant_5_1` · `ReplicatedStorage.Config.ExoticPlantsConfig`
+- **Studio path**: `ReplicatedStorage.ExoticPlants.Bubble Kelp` · `ReplicatedStorage.Config.ExoticPlantsConfig`
 - **Notes**: Final income scales with [[Mutations/_Index|Mutation]] multiplier, [[Sizes/_Index|Size]] multiplier, 2x Cash GamePass, Friend Boost, Roblox Premium, and active server cash boost.

@@ -11,5 +11,5 @@ Tags: #Fertilizers
 - **Rarity**: Rare
 - **How obtained**: Purchased from Fertilizer Shop for $17Qi
 - **Status**: built
-- **Studio path**: `ReplicatedStorage.Fertilizers.Fertilizer_6` · `ReplicatedStorage.Config.FertilizersConfig`
+- **Studio path**: `ReplicatedStorage.Fertilizers.Gravel Dust` · `ReplicatedStorage.Config.FertilizersConfig`
 - **Notes**: Equipped via the Fertilizer Shop (`FertilizerShopClient`).
