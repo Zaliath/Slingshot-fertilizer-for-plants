@@ -1,0 +1,15 @@
+# Hellfire Crown
+
+Tags: #Plants
+
+- **Id**: `Plant_11_3`
+- **Name**: Hellfire Crown
+- **Zone**: [[Hell]] (Biome #11)
+- **Tier**: 3 (Drop weight: 7%)
+- **Rarity**: Secret
+- **Grow time**: N/A — caught directly via slingshot launch
+- **Base money/s**: $10,680,690/s ($10.68M/s)
+- **Sell value**: $149,529,660 ($149.53M)
+- **Status**: built
+- **Studio path**: `ReplicatedStorage.ExoticPlants.Plant_11_3` · `ReplicatedStorage.Config.ExoticPlantsConfig`
+- **Notes**: Final income scales with [[Mutations/_Index|Mutation]] multiplier, [[Sizes/_Index|Size]] multiplier, 2x Cash GamePass, and active server cash boost.

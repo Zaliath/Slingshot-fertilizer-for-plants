@@ -2,7 +2,7 @@
 
 Tags: #Mutations
 
-Fields: Name, chance, multiplier, visual, conditions
+Fields: Name, chance, multiplier, visual
 
 - Status: planned / built / tested
 - Studio path:

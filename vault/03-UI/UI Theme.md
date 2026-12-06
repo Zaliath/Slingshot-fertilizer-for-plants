@@ -1,7 +1,33 @@
 # UI Theme
-Colors (hex):
-Fonts:
-Corner radius / strokes:
-Button style:
-Animations / sounds:
 Put reference images in `References/`.
+
+- **Colors (hex)**:
+  - **Main Shop Panel**: `#303037` base with 90° gradient `#4A4A54` → `#34343C`, stroke `#1A1A20`
+  - **Panel Header**: `#EEEEEE` base with 0° cyan-blue gradient `#4ECDFF` → `#2D82EB`
+  - **Shop Cards (`FoodCard` template)**: `#FFFFFF` base with 90° silver gradient `#D2D2D7` → `#A0A0AA`, stroke `#000000`
+  - **Toast Frame**: `#242834` (background transparency `0.08`)
+  - **Sidebar Button (`ShopButton`)**: 90° gold-orange gradient `#FFBE3C` → `#E1761C`, stroke `#1B2A35`
+  - **Action Buttons (`SlingshotShopClient`)**:
+    - Default / Buy Template: `#78E632`
+    - Buy (Cash): `#EBA532`
+    - Equip (Owned): `#50C35F`
+    - Equipped: `#468CE1`
+  - **Toast Accents**: Error `#FF6B6B`, Warning `#FFD166`, Success `#6BF178`, Overhead Earn `#87FA96` (`RGB(135, 250, 150)`), Overhead Stroke `#10121A` (`RGB(16, 18, 26)`)
+  - **Plant Rarity Colors (`RarityConfig.Rarities`)**:
+    - Common: `#AAB9C3` · Uncommon: `#5FD76E` · Rare: `#46A5FF` · Epic: `#B95FFF`
+    - Legendary: `#FFBE37` · Mythic: `#FF4B91` · Secret: `#2DF5EB` · Exotic: `#FF7341`
+  - **Trait Tier Colors (`RarityConfig.TraitTiers`)**:
+    - Common: `#A5AFB9` · Rare: `#46AAFF` · Legendary: `#FFBE37` · Mythic: `#FF4B9B` · Secret: `#37F5EB`
+- **Fonts**:
+  - Primary display & label font: `FredokaOne` (`rbxasset://fonts/families/FredokaOne.json`)
+  - Button fallback font (empty text containers with child `Label`): `LegacyArial`
+- **Corner radius / strokes**:
+  - Shop Panel: `UICorner` `16px`, `UIStroke` `5px` (`Round`, `Border`, `Outer`, `#1A1A20`)
+  - Cards (`FoodCard`): `UICorner` `12px`, `UIStroke` `3px` (`Round`, `Border`, `Outer`, `#000000`)
+  - Card ActionButton: `UICorner` `8px`, `UIStroke` `3px` (`Round`, `Border`, `Outer`, `#000000`)
+  - Sidebar Buttons (`ShopButton`): `UICorner` scale `0.304`, `UIStroke` `ScaledSize` `0.054` (`#1B2A35`)
+- **Button style**: Rounded glossy cards/buttons with subtle diagonal `Stripes` overlay, dark outer `UIStroke`, `UIGradient` vertical shading, and an `Edge` depth frame on HUD sidebar/launch buttons.
+- **Animations / sounds**:
+  - Zone banner pop tween: `UIScale` `1.15 -> 1.0` over `0.22s` (`Enum.EasingStyle.Back`, `Out`) + `Pop` sound (`0.35` scale).
+  - UI SFX (`ReplicatedStorage.Config.SoundsConfig`): `ButtonHover` (`10066936758`), `ButtonClick` (`113397864512278`), `PurchaseSuccess` (`17403146731`), `PurchaseFail` (`9119144736`), `Pop` (`113397864512278`), `Slide` (`9126233950`).
+- **StarterGui ScreenGuis (12)**: `StatsGui`, `HUDGui`, `LaunchGui`, `CutsceneGui`, `BackpackGui`, `FoodShop` (Fertilizer Shop), `SlingshotShop`, `TraitRerollGui`, `SellGui`, `IndexGui`, `ExclusiveShop`, `GameSettings`.
