@@ -34,8 +34,9 @@
   - **Offline Earnings**: `50%` of placed base × mutation × size rate (`GameConfig.OfflineEarningsRate = 0.5`, optionally doubled by `DoubleCash` when `GameConfig.OfflineDoubleCashApplies = true`, currently `false`), capped at `12 hours` (`MaxOfflineSeconds = 43200`), minimum `>10s` offline. Held in `PendingOfflineCash` until the player clicks **Claim** (`1x` via `Offline_Claim`) or **2X Claim** (`2x` via `OfflineDouble` DevProduct `3739612495`) in `OfflineEarningsGui`.
 
 - **Seed Packs (`SeedPacksConfig`)**:
-  - **Enchanted Seed** (`EnchantedSeed`): `Plant_13_2` Neon (35), `Plant_13_3` Diamond (25), `Plant_15_3` Gold (20), `Plant_17_2` Crystal (12), `Plant_18_3` Rainbow (6), `Plant_19_3` Void (2).
-  - **Rainbow Seed** (`RainbowSeed`): `Plant_16_3` Rainbow (30), `Plant_17_3` Rainbow (26), `Plant_18_3` Rainbow (22), `Plant_19_2` Diamond (14), `Plant_19_3` Void (8).
+  - Seed plants cannot receive mutation or size multipliers (`Size = "Normal"`).
+  - **Enchanted Seed** (`EnchantedSeed`, dynamic `BestPlantMult` off your best static plant): `Plant_13_2` Neon `1.25x` (35%), `Plant_13_3` Diamond `1.5x` (25%), `Plant_15_3` Gold `2x` (20%), `Plant_17_2` Crystal `2.5x` (12%), `Plant_18_3` Rainbow `3.5x` (6%), `Plant_19_3` Void `5x` (2%).
+  - **Rainbow Seed** (`RainbowSeed`, locked base `CustomBaseCashPerSec` scaled off your best static plant at hatch time): `Plant_16_3` Rainbow `2x Base` (30%), `Plant_17_3` Rainbow `3x Base` (26%), `Plant_18_3` Rainbow `4x Base` (22%), `Plant_19_2` Diamond `5x Base` (14%), `Plant_19_3` Void `7.5x Base` (8%).
 
 - **DevProduct Cash Rewards (`MonetizationConfig`)**:
   - `MoneyPack1`–`4`: `$1,000` / `$18,000` / `$350,000` / `$12,000,000`

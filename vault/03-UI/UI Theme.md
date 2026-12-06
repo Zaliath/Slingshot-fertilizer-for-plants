@@ -32,5 +32,7 @@ Put reference images in `References/`.
   - UI SFX (`ReplicatedStorage.Config.SoundsConfig`): `ButtonHover` (`10066936758`), `ButtonClick` (`113397864512278`), `PurchaseSuccess` (`17403146731`), `PurchaseFail` (`9119144736`), `Pop` (`113397864512278`), `Slide` (`9126233950`).
 - **HUD & Navigation Layout**:
   - **Left Sidebar (`HUDGui.LeftSidebar`)**: Contains only **Shop** (`ShopButtonHolder`, `LayoutOrder = 1`) and **Index** (`IndexButtonHolder`, `LayoutOrder = 2`). Slingshots, Fertilizers, My Plot TP, and the bottom-center `"SLINGSHOT!"` TP button are removed so players walk to world pads / `StarterArea`.
+  - **Right Sidebar (`HUDGui.RightSidebar`)**: Contains **Plants** (`PlantsButtonHolder`, emerald `#55DB6C` → `#249B44` gradient, multi-layered animated plant icon with swaying `FoliagePivot`, and slot `CountBadge`), opening `PlantsGui` (placed plot plants + `EQUIP BEST` + `UNEQUIP ALL`).
   - **Topbar (`TopbarPlus` v3.5.0)**: Left-aligned **Settings** gear icon (`UIAssetsConfig.Settings`, `rbxassetid://112044233145307`) toggles `GameSettings` and hides in non-`Normal` UI modes.
-- **StarterGui ScreenGuis (13)**: `StatsGui`, `HUDGui`, `LaunchGui`, `CutsceneGui`, `OfflineEarningsGui`, `BackpackGui`, `FoodShop` (Fertilizer Shop), `SlingshotShop`, `TraitRerollGui`, `SellGui`, `IndexGui`, `ExclusiveShop`, `GameSettings`.
+  - **World Leaderboards (`Workspace.Leaderboards`)**: 3 `SurfaceGui` boards (`TotalMoney`, `LuckiestCatch`, `BestIncome`) refreshed every `60s` via `LeaderboardService`.
+- **StarterGui ScreenGuis (14)**: `StatsGui`, `HUDGui`, `LaunchGui`, `CutsceneGui`, `OfflineEarningsGui`, `PlantsGui`, `BackpackGui`, `FoodShop` (Fertilizer Shop), `SlingshotShop`, `TraitRerollGui`, `SellGui`, `IndexGui`, `ExclusiveShop`, `GameSettings`.
