@@ -6,3 +6,4 @@
 5. Follow the Roblox plan-first rule: plan and get approval before building.
 6. Log every mistake in the Mistakes Log right away.
 7. Make permanent ui a screen gui instance dont make them by script unless its like completely needed to be made by script.
+8. Also when making ui images try making it multiple images in case a certain part needs to move for like a more alive feeling or to just look better
