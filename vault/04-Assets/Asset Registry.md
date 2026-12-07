@@ -39,7 +39,7 @@
 | EnchantedSeed1 / 3 / 10 | DevProduct | `3739611914` / `3739611927` / `3739612025` | `MonetizationConfig` | Grants 1 / 3 / 10 Enchanted Seeds |
 | RainbowSeed1 / 3 | DevProduct | `3739612049` / `3739612067` | `MonetizationConfig` | Grants 1 / 3 Rainbow Seeds |
 | SuperLaunch | DevProduct | `3739612141` | `MonetizationConfig` | Grants 1 Super Launch |
-| LuckyPack1 / 2 / 3 / 4 | DevProduct | `3739612150` / `3739612158` / `3739612209` / `3739612217` | `MonetizationConfig` | Income-scaled Cash packs (`300s`/`1500s`/`6000s`/`28800s`) |
+| LuckyPack1 / 2 / 3 / 4 | DevProduct | `3739612150` / `3739612158` / `3739612209` / `3739612217` | `MonetizationConfig` | Grants `3` / `10` / `35` / `60` Super Launches |
 | MoneyPack1 / 2 / 3 / 4 | DevProduct | `3739612231` / `3739612281` / `3739612299` / `3739612311` | `MonetizationConfig` | Income-scaled Cash packs (`180s`/`900s`/`3600s`/`18000s`) |
 | OfflineDouble | DevProduct | `3739612495` | `MonetizationConfig` | Doubles pending offline cash |
 | GiftDoubleCash / GiftDoubleLuck / GiftAutoTraitRoll | DevProduct | `3739612514` / `3739612535` / `3739650333` | `MonetizationConfig` | Gift GamePasses to another player |
