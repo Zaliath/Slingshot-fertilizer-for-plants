@@ -43,6 +43,7 @@
 | MoneyPack1 / 2 / 3 / 4 | DevProduct | `3739612231` / `3739612281` / `3739612299` / `3739612311` | `MonetizationConfig` | Income-scaled Cash packs (`180s`/`900s`/`3600s`/`18000s`) |
 | OfflineDouble | DevProduct | `3739612495` | `MonetizationConfig` | Doubles pending offline cash |
 | GiftDoubleCash / GiftDoubleLuck / GiftAutoTraitRoll | DevProduct | `3739612514` / `3739612535` / `3739650333` | `MonetizationConfig` | Gift GamePasses to another player |
+| SkipGrowth_9 / 20 / 60 / 90 / 299 / 599 | DevProduct | `3740965060` / `3740965107` / `3740965147` / `3740965186` / `3740965230` / `3740965274` | `MonetizationConfig` | Skip plant growth timers (`9` / `20` / `60` / `90` / `299` / `599` R$); icon `skip_growth_icon.png` |
 | Slingshot Models (39) | Models | `Twig Slingshot`..`Eclipse Nova` | `ReplicatedStorage.Slingshots` | 39 slingshot models named by display name (`SlingshotId` attr) |
 | Fertilizer Models (39) | Models | `Garden Compost`..`Eclipse Stardust` | `ReplicatedStorage.Fertilizers` | 39 fertilizer models named by display name (`FertilizerId` attr) |
 | ExoticPlant Models (57) | Models | `Sunbloom`..`Eclipse Crownflower` | `ReplicatedStorage.ExoticPlants` | 57 plant models named by display name (`PlantId` attr) |
