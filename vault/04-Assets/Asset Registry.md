@@ -34,7 +34,7 @@
 | Rainbow Texture | Texture | `rbxassetid://116313988861668` | `ReplicatedStorage.MutationTextures.Rainbow` | `Color3(255, 255, 255)`, `Trans=0.2`, `5x5` |
 | Ruby Texture | Texture | `rbxassetid://139607786735829` | `ReplicatedStorage.MutationTextures.Ruby` | `Color3(255, 0, 4)`, `Trans=0.2`, `5x5` |
 | DoubleCash | GamePass | `2110803059` | `MonetizationConfig` | 2x Cash income |
-| DoubleLuck | GamePass | `2111545028` | `MonetizationConfig` | 2x Plant Luck |
+| DoubleXP | GamePass | `2111545028` | `MonetizationConfig` | 2x Power XP |
 | AutoTraitRoll | GamePass | `2110635085` | `MonetizationConfig` | Auto-roll traits (99 R$) |
 | EnchantedSeed1 / 3 / 10 | DevProduct | `3739611914` / `3739611927` / `3739612025` | `MonetizationConfig` | Grants 1 / 3 / 10 Enchanted Seeds |
 | RainbowSeed1 / 3 | DevProduct | `3739612049` / `3739612067` | `MonetizationConfig` | Grants 1 / 3 Rainbow Seeds |
@@ -42,7 +42,7 @@
 | LuckyPack1 / 2 / 3 / 4 | DevProduct | `3739612150` / `3739612158` / `3739612209` / `3739612217` | `MonetizationConfig` | Grants `3` / `10` / `35` / `60` Super Launches |
 | MoneyPack1 / 2 / 3 / 4 | DevProduct | `3739612231` / `3739612281` / `3739612299` / `3739612311` | `MonetizationConfig` | Income-scaled Cash packs (`180s`/`900s`/`3600s`/`18000s`) |
 | OfflineDouble | DevProduct | `3739612495` | `MonetizationConfig` | Doubles pending offline cash |
-| GiftDoubleCash / GiftDoubleLuck / GiftAutoTraitRoll | DevProduct | `3739612514` / `3739612535` / `3739650333` | `MonetizationConfig` | Gift GamePasses to another player |
+| GiftDoubleCash / GiftDoubleXP / GiftAutoTraitRoll | DevProduct | `3739612514` / `3739612535` / `3739650333` | `MonetizationConfig` | Gift GamePasses to another player |
 | SkipGrowth_9 / 20 / 60 / 90 / 299 / 599 | DevProduct | `3740965060` / `3740965107` / `3740965147` / `3740965186` / `3740965230` / `3740965274` | `MonetizationConfig` | Skip plant growth timers (`9` / `20` / `60` / `90` / `299` / `599` R$); icon `skip_growth_icon.png` |
 | Slingshot Models (39) | Models | `Twig Slingshot`..`Eclipse Nova` | `ReplicatedStorage.Slingshots` | 39 slingshot models named by display name (`SlingshotId` attr) |
 | Fertilizer Models (39) | Models | `Garden Compost`..`Eclipse Stardust` | `ReplicatedStorage.Fertilizers` | 39 fertilizer models named by display name (`FertilizerId` attr) |

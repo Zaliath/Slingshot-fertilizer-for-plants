@@ -6,15 +6,15 @@
 
 - **Power Levels, Practice Range & Launch XP (`LevelConfig`, `TrainingService`, `SlingshotService`)**:
   - **Throw Power**: `BaseThrowPower = 60` at `Lv. 1`, `+5` Power per level (`PowerPerLevel = 5`), up to `MaxLevel` (`3059`, covering all 21 biomes out to `15,360` studs).
-  - **XP Curve**: `BaseXp = 22`, `XpPerArea = 4.0`, and 22-entry `PaceXp` table calibrated for ~16h (2 days) of optimal Robux-boosted play across 21 biomes.
+  - **XP Curve**: `BaseXp = 22`, `XpPerArea = 4.0`, and monotonically increasing `PaceXp` + precomputed `LevelConfig.XpTable` (`XpTable[1] = 5`, `XpTable[lv] = max(raw, prev + 1)`) calibrated for ~16h (2 days) of optimal Robux-boosted play across 21 biomes.
   - **Slingshots (1–45)**: Sequential unlock (`$0` → `$1.2e69`), doubling `XpPerRep` each tier (`2^(Id - 1)`).
-  - **Active Launch XP**: `(XpPerRep * 4) * TimingMult * (1 + HitRings * 0.5) * (UseSuper ? 2 : 1) * (1 + Trait.XpBonus)` (`TimingMult`: `0.5x` WEAK → `1.75x` PERFECT!/SUPER!).
-  - **Slingshot Practice Range**: Each plot spawns a `PracticePad` + bullseye target stand at `FenceConfig.PracticeRangeOffset` (`(-15.5, 0.51, -24.6)`), awarding `XpPerRep * (1 + Trait.XpBonus)` every `0.5s` plus `+2x` clickable bullseye tap-bonuses.
+  - **Active Launch XP**: `(XpPerRep * 4) * TimingMult * (1 + HitRings * 0.5) * (UseSuper ? 2 : 1) * (1 + Trait.XpBonus) * (DoubleXPPass ? 2 : 1)` (`TimingMult`: `0.5x` WEAK → `1.75x` PERFECT!/SUPER!).
+  - **Slingshot Practice Range**: Each plot spawns a `PracticePad` + bullseye target stand at `FenceConfig.PracticeRangeOffset` (`(-15.5, 0.51, -24.6)`), awarding `XpPerRep * (1 + Trait.XpBonus) * (DoubleXPPass ? 2 : 1)` every `0.5s` plus `+2x` clickable bullseye tap-bonuses.
 
 - **Launch & RNG Formulas** (`SlingshotService` & `DataService`):
   - **Power Bar**: `SUPER!` = `1.50x` luck (`1.07x` dist); `|pos - 0.5| <= 0.04` -> `PERFECT!` (`1.50x` luck, `1.07x` dist); `<= 0.10` -> `GREAT!` (`1.25x` luck, `1.02x` dist); `<= 0.22` -> `GOOD` (`1.00x` luck, `0.96x` dist); `<= 0.36` -> `OKAY` (`0.75x` luck, `0.84x` dist); else `WEAK` (`0.50x` luck, `0.70x` dist).
   - **Launch Range (studs)**: `floor(LevelConfig.ThrowPowerForLevel(ThrowLevel) * distMult)`.
-  - **Total Luck**: `Fertilizer.LuckMultiplier * (1 + Trait.LuckBonus) * (DoubleLuckPass ? 2 : 1) * ServerLuckBoost * WeatherLuckBoost * PremiumLuckBoost * powerMult * (isSuper ? 2.0 : 1.0)`.
+  - **Total Luck**: `Fertilizer.LuckMultiplier * (1 + Trait.LuckBonus) * ServerLuckBoost * WeatherLuckBoost * PremiumLuckBoost * powerMult * (isSuper ? 2.0 : 1.0)`.
   - **Plant Tier Weights**: Tier 1 = `68`, Tier 2 = `25 * (1 + (luck - 1) * 0.45)`, Tier 3 = `7 * (1 + (luck - 1) * 0.85)`.
   - **Mutations (`MutationsConfig`)**: Fixed `19.95%` base chance (`Gold 12%` 1.5x, `Crystal 4%` 2.5x, `Neon 2%` 4x, `Diamond 1.2%` 6x, `Rainbow 0.5%` 12x, `Void 0.25%` 20x), scaled mildly by Traits/Weather/Admin Abuse and hard-capped at `40%` (`55%` during Admin MutationLuck events). Fertilizers add `0%` flat mutation bonus.
   - **Size Weights**: `Small` 15, `Normal` 67, `Big` 14, `Giant` 4 (`Big`/`Giant` boosted `1.4x` when `Trait.XpBonus >= 0.4`).
