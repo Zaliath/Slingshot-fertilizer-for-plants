@@ -44,9 +44,9 @@
 | OfflineDouble | DevProduct | `3739612495` | `MonetizationConfig` | Doubles pending offline cash (`49 R$`) |
 | GiftDoubleCash / GiftDoubleXP / GiftAutoTraitRoll | DevProduct | `3739612514` / `3739612535` / `3739650333` | `MonetizationConfig` | Gift GamePasses to another player (`60` / `76` / `99 R$`) |
 | SkipGrowth_9 / 20 / 60 / 90 / 299 / 599 | DevProduct | `3740965060` / `3740965107` / `3740965147` / `3740965186` / `3740965230` / `3740965274` | `MonetizationConfig` | Skip plant growth timers (`9` / `20` / `60` / `90` / `299` / `599` R$); icon `skip_growth_icon.png` |
-| Slingshot Models (39) | Models | `Twig Slingshot`..`Eclipse Nova` | `ReplicatedStorage.Slingshots` | 39 slingshot models named by display name (`SlingshotId` attr) |
-| Fertilizer Models (39) | Models | `Garden Compost`..`Eclipse Stardust` | `ReplicatedStorage.Fertilizers` | 39 fertilizer models named by display name (`FertilizerId` attr) |
-| ExoticPlant Models (57) | Models | `Sunbloom`..`Eclipse Crownflower` | `ReplicatedStorage.ExoticPlants` | 57 plant models named by display name (`PlantId` attr) |
+| Slingshot Models (45) | Models | `Twig Slingshot`..`Celestial Apex Cannon` | `ReplicatedStorage.Slingshots` | 45 slingshot models named by display name (`SlingshotId` attr) |
+| Fertilizer Models (45) | Models | `Garden Compost`..`Aether Nectar` | `ReplicatedStorage.Fertilizers` | 45 optimized release fertilizer models across 7 container archetypes (`FertilizerId` attr) |
+| ExoticPlant Models (63) | Models | `Sunbloom`..`Aether Spire` | `ReplicatedStorage.ExoticPlants` | 63 plant models named by display name (`PlantId` attr) |
 | SeedPack Models (2) | Models | `EnchantedSeed`, `RainbowSeed` | `ReplicatedStorage.SeedPacks` | Exclusive seed pack models |
 | PestCritter Models (3) | Models | 3 critter models | `ReplicatedStorage.PestCritters` | Used during Critter Raids |
 | PlotTemplates (2) | Models | 2 templates | `ReplicatedStorage.PlotTemplates` | Player plot templates |
